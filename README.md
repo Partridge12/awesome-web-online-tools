@@ -67,6 +67,7 @@ Legend: 🆓 free · 💰 freemium (core features free, extras paid) · ⭐ edit
 
 - [Merge PPT Online](https://aippt.org/merge-ppt) - Combine several PowerPoint files into one presentation in your browser, keeping slides editable and without uploading files. 🆓 [🔓](https://github.com/dunwar/pptx-merge)
 - [PPT Compressor](https://aippt.org/compress-ppt) - Reduce PPTX file size in your browser by recompressing slide images while keeping text, shapes and notes editable. 🆓 [🔓](https://github.com/dunwar/pptx-merge)
+- [CompressPDF.dev](https://compresspdf.dev/) - Free browser-based PDF compressor to reduce file size quickly without signup.
 
 ### Education Tools
 
